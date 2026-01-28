@@ -6,9 +6,9 @@ const skills = [
     { name: 'HTML/CSS', level: '70', category: 'frontend' },
     { name: 'JavaScript', level: '70', category: 'frontend' },
     { name: 'React', level: '80', category: 'frontend' },
-    { name: 'TypeScript', level: '1', category: 'frontend' },
+    { name: 'TypeScript', level: '50', category: 'frontend' },
     { name: 'Tailwind CSS', level: '80', category: 'frontend' },
-    { name: 'Next.js', level: '1', category: 'frontend' },
+    { name: 'Next.js', level: '10', category: 'frontend' },
 
     //backend
     { name: "Node.js", level: 80, category: "backend" },
