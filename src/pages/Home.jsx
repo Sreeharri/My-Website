@@ -6,6 +6,7 @@ import HeroSection from '../components/HeroSection'
 import AboutMe from '../components/AboutMe'
 import SkillsSection from '../components/SkillsSection'
 import ProjectsSection from '../components/ProjectsSection'
+import WorkExperience from '../components/WorkExperience'
 import ContactSection from '../components/ContactSection'
 import Footer from '../components/Footer'
 
@@ -25,6 +26,7 @@ const Home = () => {
         <HeroSection/>
         <AboutMe/>
         <SkillsSection/>
+        <WorkExperience/>
         <ProjectsSection/>
         <ContactSection />
        </main>
