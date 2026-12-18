@@ -143,7 +143,7 @@ const universitySpecialProjects = [
       "JavaScript",
       "evaluation Metrics",
     ],
-    demoUrl: "https://www.args.me/index.html",
+    demoUrl: "https://args-me-ui-aqeu.vercel.app/",
     githubUrl: "https://www.args.me/index.html",
   },
 ];
